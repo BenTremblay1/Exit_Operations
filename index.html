@@ -13,21 +13,21 @@
     <header>
         <div class="header-pattern"></div>
         <nav class="navigation">
-            <a href="outfit.html" class="nav-item">
-                <div class="nav-icon"><img src="images/outfit.png" alt="Outfit"></div>
-                <span class="nav-label">OUTFIT</span>
+            <a href="house.html" class="nav-item">
+                <div class="nav-icon"><img src="images/outfit.png" alt="House"></div>
+                <span class="nav-label">HOUSE</span>
             </a>
-            <a href="proprietors.html" class="nav-item">
-                <div class="nav-icon"><img src="images/proprieter.png" alt="Proprietors"></div>
-                <span class="nav-label">PROPRIETORS</span>
+            <a href="stewards.html" class="nav-item">
+                <div class="nav-icon"><img src="images/proprieter.png" alt="Stewards"></div>
+                <span class="nav-label">STEWARDS</span>
             </a>
-            <a href="posse.html" class="nav-item">
-                <div class="nav-icon"><img src="images/Posse.png" alt="Posse"></div>
-                <span class="nav-label">POSSE</span>
+            <a href="holdings.html" class="nav-item">
+                <div class="nav-icon"><img src="images/Posse.png" alt="Holdings"></div>
+                <span class="nav-label">HOLDINGS</span>
             </a>
-            <a href="dispatches.html" class="nav-item">
-                <div class="nav-icon"><img src="images/dispaches.png" alt="Dispatches"></div>
-                <span class="nav-label">DISPATCHES</span>
+            <a href="ledger.html" class="nav-item">
+                <div class="nav-icon"><img src="images/dispaches.png" alt="Ledger"></div>
+                <span class="nav-label">LEDGER</span>
             </a>
         </nav>
     </header>
@@ -43,7 +43,7 @@
         const navItems = document.querySelectorAll('.nav-item');
         navItems.forEach(item => {
             const href = item.getAttribute('href');
-            if (href === currentPage || (currentPage === 'index.html' && href === 'index.html')) {
+            if (href === currentPage) {
                 item.classList.add('active');
             }
         });
